@@ -1,4 +1,4 @@
-# projeto-BI_LAB
+# BI LAB
 
 Projeto integrador do 4º semestre de Ciência da Computação da **Faculdade Impacta**, nas disciplinas de Business Intelligence, Análise Exploratória e Banco de Dados.
 
