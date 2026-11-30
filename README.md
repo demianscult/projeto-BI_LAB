@@ -88,7 +88,8 @@ Os indicadores marcados como **Amostra** vêm de uma amostra de ~1% da votação
    - Depois, rode as consultas de `04_consultas_analiticas.sql`.
 2. **Power BI.**
    - Abra `powerbi/BI_LAB.pbix` no Power BI Desktop.
-   - Se for atualizar os dados, aponte o parâmetro de pasta das consultas para `dados/modelo_dimensional/` e clique em **Atualizar**.
+   - O arquivo lê as planilhas de `C:\BI_LAB\tabelas\`, definido no parâmetro `PastaDados`. Para atualizar os dados, copie para essa pasta as 12 planilhas de `dados/modelo_dimensional/` e clique em **Atualizar**.
+   - Para usar outra pasta, mude o caminho em **Transformar dados > Editar parâmetros > PastaDados**.
 
 ## Estrutura do repositório
 
