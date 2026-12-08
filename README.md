@@ -8,7 +8,7 @@ O projeto transforma os dados abertos do TSE em indicadores sobre o perfil do el
 
 ![Visão Geral do dashboard](docs/imagens/01_visao_geral.png)
 
-**Equipe BI LAB:** Evellyn · Liandra · Isabella · Lucas · Maria Luiza 
+**Equipe BI LAB:** Evellyn · Liandra · Isabella · Lucas Denobile · Maria Luiza 
 
 ---
 
