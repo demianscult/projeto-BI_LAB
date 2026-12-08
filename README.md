@@ -1,6 +1,6 @@
 # BI LAB
 
-Projeto integrador do 4º semestre de Ciência da Computação da **Faculdade Impacta**, nas disciplinas de Business Intelligence, Análise Exploratória e Banco de Dados.
+Projeto integrador do 4º semestre de Ciência da Computação da **Faculdade Impacta**, nas disciplinas de Applied BI, Relational Database Programming (T-SQL) e Business Intelligence.
 
 **Inteligência Eleitoral — Município de São Paulo · Eleições Gerais 2022**
 
